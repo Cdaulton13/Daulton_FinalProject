@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top 2000 Web Series Visualization</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Top 2000 Web Series Explorer</h1>
+    <p>Rating • Popularity (Votes) • Genre • Year • Country</p>
+  </header>
+
+  <section id="filters-section">
+    <h2>Filters</h2>
+    <div class="filter-group">
+      <label>Genre:</label>
+      <select id="genreFilter" multiple></select>
+    </div>
+    <div class="filter-group">
+      <label>Country:</label>
+      <select id="countryFilter"></select>
+    </div>
+    <div class="filter-group">
+      <label>Year Range:</label>
+      <input type="range" id="yearMin" min="1990" max="2030" value="2000">
+      <input type="range" id="yearMax" min="1990" max="2030" value="2030">
+      <span id="yearDisplay"></span>
+    </div>
+  </section>
+
+  <section id="scatter-section">
+    <h2>Scatterplot: Rating vs Votes</h2>
+    <svg id="scatter"></svg>
+  </section>
+
+  <section id="bar-section">
+    <h2>Average Rating by Genre</h2>
+    <svg id="barChart"></svg>
+  </section>
+
+  <section id="timeline-section">
+    <h2>Rating & Popularity Over Time</h2>
+    <svg id="timeline"></svg>
+  </section>
+
+  <section id="table-section">
+    <h2>Selected Shows</h2>
+    <table id="detailsTable">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Genre</th>
+          <th>Rating</th>
+          <th>Votes</th>
+          <th>Year</th>
+          <th>Country</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <script src="js/scatter.js"></script>
+  <script src="js/bar.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/table.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

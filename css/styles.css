@@ -1,0 +1,9 @@
+body {font-family: Arial; margin:20px; background:#fafafa;}
+header{text-align:center;margin-bottom:30px;}
+section{margin-bottom:40px;}
+#filters-section{padding:15px;background:#f0f0f0;border-radius:8px;margin-bottom:30px;}
+.filter-group{margin:10px 0;}
+svg{width:100%;height:450px;background:white;border:1px solid #ccc;}
+#detailsTable{width:100%;border-collapse:collapse;}
+#detailsTable th,#detailsTable td{padding:8px;border:1px solid #ccc;}
+.tooltip{position:absolute;padding:6px 10px;background:black;color:white;font-size:12px;pointer-events:none;border-radius:4px;opacity:0;}
